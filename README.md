@@ -1,41 +1,34 @@
 # Priyatham Chimmani
 
-**Enterprise data, systems & applied AI · Hexion Inc. · Columbus, Ohio**
+**Enterprise data and applied AI at Hexion** · Columbus, Ohio
 
-I work across EHS platforms, governed data and decision support, connecting operational systems with clear, traceable analysis.
+I help plant teams and business leaders decide when they can trust a number. A plant can look safer on paper simply because someone entered too many hours worked. My work connects the dashboard back to the records behind it, so people can spot problems before they act.
 
-[Portfolio](https://priyatham9.github.io/) · [Grounded research](https://grounded-chi-five.vercel.app/) · [LinkedIn](https://linkedin.com/in/priyatham9) · [Email](mailto:priyatham9@gmail.com)
+[Portfolio](https://priyatham9.github.io/) · [Case studies](https://priyatham-personal-site.vercel.app/work/) · [Research](https://grounded-chi-five.vercel.app/) · [LinkedIn](https://linkedin.com/in/priyatham9) · [Email](mailto:priyatham9@gmail.com)
 
-## Focus
+## Decisions at Hexion
 
-- **Foundry:** ontology-led integration across EHS, supply chain, procurement and finance.
-- **EHS:** enterprise platform administration, safety metrics and regulatory reporting.
-- **AI:** grounded question answering, summarization and reproducible agent workflows.
-- **CRM:** Dynamics 365 data integration within enterprise reporting pipelines.
-- **Finance:** decision support, optimization and governed financial data integration.
+| Business question | What I built |
+| --- | --- |
+| How can sites spend less time reporting? | I led a [two-phase Gensuite refresh](https://priyatham-personal-site.vercel.app/work/gensuite-refresh.html) with 80+ enhancements. Across EHS and sustainability reporting, workflow changes cut reporting time by 30%. |
+| Where should commercial teams focus? | The [Micro Market Model](https://priyatham-personal-site.vercel.app/work/micro-market-model.html) uses linear programming to rank market opportunities. It earned a Transformation Award. |
+| Can two teams calculate the same safety metric consistently? | The [EHS Insight Hub](https://priyatham-personal-site.vercel.app/work/insight-hub.html) puts shared calculation rules behind a Palantir Foundry widget spanning 12 types of records. The widget is in review. |
+| How can a manager check an AI answer? | The [enterprise agent layer](https://priyatham-personal-site.vercel.app/work/agent-layer.html) connects questions to source records and uses repeatable calculations for the numbers. |
 
-## Selected work
+## Try a decision yourself
 
-- **[EHS Insight Hub](https://priyatham-personal-site.vercel.app/work/insight-hub.html)** — Palantir Foundry widget over 12 linked EHS ontology object types, with centralized KPI and status logic. In review.
-- **[Gensuite refresh](https://priyatham-personal-site.vercel.app/work/gensuite-refresh.html)** — Phases 1 and 2 of the enterprise EHS application refresh, including 80+ feature enhancements.
-- **[Micro Market Model](https://priyatham-personal-site.vercel.app/work/micro-market-model.html)** — Python linear-programming engine for micro-market decision support. Transformation Award.
-- **[Enterprise agent layer](https://priyatham-personal-site.vercel.app/work/agent-layer.html)** — Natural-language query and summarization agents using MCP and deterministic algorithms.
-- **[Grounded](https://grounded-chi-five.vercel.app/)** — A research programme examining OSHA data quality, safety-critical AI grounding and analytical methods. Public code, methods and limitations; papers are working drafts without external peer review. No language model has been evaluated in the grounding benchmark.
+These independent labs use synthetic data. The Foundry example illustrates the design pattern without requiring a Palantir account.
 
-## Explore the work
+- **[Investigate a production batch](https://priyatham9.github.io/labs/foundry/)** · Trace a change in yield back to equipment, supplier lots and lab results. See what the comparison can establish.
+- **[Challenge a sales forecast](https://priyatham9.github.io/labs/crm/)** · Change the closing rate and compare the forecast across groups of customers.
+- **[Estimate cash tied up in operations](https://priyatham9.github.io/labs/finance/)** · Change how quickly customers pay and export the assumptions behind the result.
 
-- **[Foundry-pattern lab](https://priyatham9.github.io/labs/foundry/)** — Follow connected batches, material lots and laboratory evidence; inspect what a comparison can support.
-- **[CRM lab](https://priyatham9.github.io/labs/crm/)** — Compare cohort conversion and share a closing-rate scenario.
-- **[Finance lab](https://priyatham9.github.io/labs/finance/)** — Explore working-capital drivers and export a scenario with its formulas and assumptions.
-- **[EHS filing checker](https://ehs-osha-analysis.vercel.app/filing_check.html)** — Screen a filing for plausibility and download the report.
-- **[AI benchmark explorer](https://ehs-ai-grounding-eval.vercel.app/#explore)** — Search safety-critical questions and inspect their evidence requirements.
+## Inspect the evidence
 
-The three labs start with synthetic examples. They are independent demonstrations, not employer deployments; the Foundry-pattern lab is not a Palantir product or integration.
+Start with the [OSHA filing checker](https://ehs-osha-analysis.vercel.app/filing_check.html). Try changing hours worked while holding injuries constant. Then inspect the [analysis of 2.8 million filings](https://github.com/priyatham9/ehs-osha-analysis) to see how unusual entries can change a national benchmark.
 
-## Experience
+[Grounded](https://github.com/priyatham9/grounded) extends that question to safety research. Can a system retrieve evidence that actually supports its answer? Explore the [benchmark](https://ehs-ai-grounding-eval.vercel.app/#explore), [scoring code](https://github.com/priyatham9/ehs-ai-grounding-eval), [human factors ontology](https://github.com/priyatham9/ehs-human-factors-ontology) and [risk simulations](https://github.com/priyatham9/ehs-risk-sem). The papers are working drafts awaiting external peer review. The benchmark has tested retrieval methods only, with no language model evaluation yet.
 
-At **Hexion**, I administer the global Benchmark ESG (Gensuite) platform, support OSHA, MSHA and ACC reporting, and build data and reporting workflows across SAP, Dynamics 365, Icertis and warehouse feeds. My work includes Databricks pipelines, Power BI and Microsoft Fabric reporting, and a migration toward a governed Palantir Foundry ontology.
+## How I build
 
-Recognition includes **Leadership**, **Transformation** and **STAR** awards.
-
-**Tools:** Python · SQL · PySpark · Databricks · Palantir Foundry · Power BI · Microsoft Fabric · Dynamics 365 · SAP · MCP
+I administer Benchmark ESG globally and work across SAP, Dynamics 365 and Icertis. I use Python, SQL and PySpark in Databricks, connect records through Palantir Foundry, and build reporting in Power BI and Microsoft Fabric. My work supports OSHA, MSHA and ACC reporting and has received Leadership, Transformation and STAR awards.
